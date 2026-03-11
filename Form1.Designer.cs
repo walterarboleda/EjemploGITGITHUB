@@ -28,12 +28,32 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            btnLaura = new Button();
+            SuspendLayout();
+            // 
+            // btnLaura
+            // 
+            btnLaura.Location = new Point(372, 208);
+            btnLaura.Name = "btnLaura";
+            btnLaura.Size = new Size(75, 23);
+            btnLaura.TabIndex = 0;
+            btnLaura.Text = "Laura";
+            btnLaura.UseVisualStyleBackColor = true;
+            btnLaura.Click += btnLaura_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(btnLaura);
+            Name = "Form1";
             Text = "Form1";
+            ResumeLayout(false);
         }
 
         #endregion
+
+        private Button btnLaura;
     }
 }
